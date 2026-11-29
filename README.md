@@ -12,7 +12,6 @@
 [![GitHub](https://img.shields.io/badge/TensorLM.io-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://github.com/Hilal-11)
 
 </div>
----
 
 - 🚀 Self taught software engineer, i love to build softwares.
 - 🧩 Creator of **Lokalhostui.com**, a tiny product.
