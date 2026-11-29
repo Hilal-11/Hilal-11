@@ -8,6 +8,7 @@ I build production-ready components, templates, and tools so developers can ship
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://hila-11.com)
 [![Lokalhost.io](https://img.shields.io/badge/Localhostui.com-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://localhostui.com)
+[![Pretty-bills](https://img.shields.io/badge/Pretty-bills-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://pretty-bills-pro.vercel.app/)
 [![SnapLnk](https://img.shields.io/badge/Snaplnk.pro-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://snaplnk.pro)
 [![GitHub](https://img.shields.io/badge/Follow-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hilal-11)
 [![GitHub](https://img.shields.io/badge/TensorLM.io-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://github.com/Hilal-11)
@@ -24,15 +25,4 @@ I build production-ready components, templates, and tools so developers can ship
 - 🌱 Open source first: **80+ public repositories**
 - 🎓 I also teach web development, programming, and data analysis
 - 📍 Based in Kashmir, India
----
-## What I'm building
-
-### 🧩 [Lokalhost.io](https://localhostui.com) — ship faster with production-ready UI
-A component registry and template marketplace for modern web development.
-**Stack:** Next.js · TypeScript · Tailwind CSS · Node.js · MongoDB
-
-### 🔗 [SnapLnk](https://snaplnk.pro) — short links that tell you more
-A URL shortener that turns long links into short, shareable ones and shows you exactly how they perform.
-**Stack:** Next.js · TypeScript · Supabase · Tailwind CSS
-
 ---
