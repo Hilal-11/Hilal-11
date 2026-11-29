@@ -19,4 +19,3 @@
 - 🔗 Creator of **Pretty-bills** make pretty invoices.
 - 📱 tech | cinema | games | sleep | solitude.
 
----
