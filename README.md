@@ -19,5 +19,6 @@ I build softwares.
 - 🧩 Creator of **Lokalhostui.com**, a tiny product.
 - 🔗 Creator of **SnapLnk.pro** url-shortener.
 - 🔗 Creator of **Pretty-bills** make pretty invoices.
-- 📱 tech | cinema | games | sleep | solitude
+- 📱 tech | cinema | games | sleep | solitude.
+
 ---
