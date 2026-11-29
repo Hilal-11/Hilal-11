@@ -13,9 +13,9 @@
 
 </div>
 
-- 🚀 Self taught software engineer, i love to build softwares.
+- 😶‍🌫️ Self taught software engineer, i love to build softwares.
 - 🧩 Creator of [lokalhostui](https://localhostui.com) a tiny product.
-- 🔗 Creator of [snaplnk.pro](https://snaplnk.pro) url-shortener.
-- 🔗 Creator of [pretty-bills](https://pretty-bills-pro.vercel.app/) make pretty invoices.
-- 📱 tech | cinema | games | sleep | solitude.
+- 🧑‍💻 Creator of [snaplnk.pro](https://snaplnk.pro) url-shortener.
+- ⭐ Creator of [pretty-bills](https://pretty-bills-pro.vercel.app/) make pretty invoices.
+- 🫠 tech | cinema | games | sleep | solitude.
 
