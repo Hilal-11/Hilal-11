@@ -11,7 +11,7 @@
 [![GitHub](https://img.shields.io/badge/Follow-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hilal-11)
 [![GitHub](https://img.shields.io/badge/TensorLM.io-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://github.com/Hilal-11)
 
-[![agent-skills](https://img.shields.io/badge/agent-skills-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://snaplnk.pro)
+[![agent-skills](https://img.shields.io/badge/agent--skills-000000?style=for-the-badge&logo=anthropic&logoColor=white)](https://github.com/Hilal-11/ui-skills)
 
 </div>
 
