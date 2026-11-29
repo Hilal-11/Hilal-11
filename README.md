@@ -19,6 +19,6 @@
 - 🧩 Creator of [lokalhostui](https://localhostui.com) a tiny product.
 - 🧑‍💻 Creator of [snaplnk.pro](https://snaplnk.pro) url-shortener.
 - ⭐ Creator of [pretty-bills](https://pretty-bills-pro.vercel.app/) make pretty invoices.
-- 🧼 No ai slop manifesto want proof - [ui-skills.dev](https://prettybill.app), then try your favorite ui-skill.
+- 🧼 No ai slop manifesto want proof [ui-skills.dev](https://prettybill.app), then try your favorite ui-skill.
 - 🫠 tech | cinema | games | sleep | solitude.
 
