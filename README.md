@@ -15,7 +15,7 @@
 
 - 🚀 Self taught software engineer, i love to build softwares.
 - 🧩 Creator of **Lokalhostui.com**, a tiny product.
-- 🔗 Creator of **SnapLnk.pro** url-shortener.
+- 🔗 Creator of [![Snaplnk.pro]](https://snaplnk.pro) url-shortener.
 - 🔗 Creator of **Pretty-bills** make pretty invoices.
 - 📱 tech | cinema | games | sleep | solitude.
 
