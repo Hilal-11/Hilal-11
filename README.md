@@ -9,7 +9,7 @@
 [![Pretty-bills](https://img.shields.io/badge/Prettybills-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://pretty-bills-pro.vercel.app/)
 [![SnapLnk](https://img.shields.io/badge/Snaplnk.pro-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://snaplnk.pro)
 [![GitHub](https://img.shields.io/badge/TensorLM.io-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://github.com/Hilal-11)
-[![agent-skills](https://img.shields.io/badge/agent--skills-ffffff?style=for-the-badge&logo=anthropic&logoColor=white)](https://github.com/Hilal-11/ui-skills)
+[![agent-skills](https://img.shields.io/badge/agent--skills-ffffff?style=for-the-badge&logo=anthropic&logoColor=black)](https://github.com/Hilal-11/ui-skills)
 
 </div>
 
