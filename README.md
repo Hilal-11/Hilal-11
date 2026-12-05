@@ -9,7 +9,7 @@
 [![Pretty-bills](https://img.shields.io/badge/Prettybills-015EFB?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://pretty-bills-pro.vercel.app/)
 [![SnapLnk](https://img.shields.io/badge/Snaplnk.pro-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://snaplnk.pro)
 [![GitHub](https://img.shields.io/badge/TensorLM.io-CC5500?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://github.com/Hilal-11)
-[![agent-skills](https://img.shields.io/badge/agent--skills-ffffff?style=for-the-badge&logo=anthropic&logoColor=black&borderRadius=6)](https://github.com/Hilal-11/ui-skills)
+[![agent-skills](https://img.shields.io/badge/agent--skills-ffffff?style=for-the-badge&logo=anthropic&logoColor=black&borderRadius=6)](https://slopless-ui-skills.vercel.app/)
 
 </div>
 
@@ -17,6 +17,6 @@
 - 🧩 Creator of [lokalhostui](https://localhostui.com) a tiny product.
 - 🧑‍💻 Creator of [snaplnk.pro](https://snaplnk.pro) url-shortener.
 - ⭐ Creator of [pretty-bills](https://pretty-bills-pro.vercel.app/) make pretty invoices.
-- 🧼 No ai slop manifesto want proof [ui-skills.dev](https://prettybill.app), then try your favorite ui-skill.
+- 🧼 No ai slop manifesto want proof [ui-skills.dev](https://slopless-ui-skills.vercel.app/), then try your favorite ui-skill.
 - 🫠 tech | cinema | games | sleep | solitude.
 
