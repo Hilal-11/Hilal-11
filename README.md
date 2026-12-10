@@ -11,7 +11,7 @@
 [![agent-skills](https://img.shields.io/badge/agent--skills-ffffff?style=for-the-badge&logo=anthropic&logoColor=black&borderRadius=6)](https://slopless-ui-skills.vercel.app/)
 [![GitHub](https://img.shields.io/badge/TensorLM.io-CC5500?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://github.com/Hilal-11)
 [![tooFree.com](https://img.shields.io/badge/tooFree.com-6366F1?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://github.com/Hilal-11/toofree)
-[![Blessings](https://img.shields.io/badge/Blessings-414141?style=for-the-badge&logo=googleplay&logoColor=white)](https://github.com/Hilal-11/blessings)
+[![Blessings](https://img.shields.io/badge/Blessings-F43F5E?style=for-the-badge&logo=googleplay&logoColor=white)](https://github.com/Hilal-11/blessings)
 
 </div>
 
