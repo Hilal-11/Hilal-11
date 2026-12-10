@@ -6,7 +6,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://hila-11.com)
 [![Lokalhostui](https://img.shields.io/badge/Localhostui.com-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://localhostui.com)
-[![Pretty-bills](https://img.shields.io/badge/Prettybills-015EFB?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://pretty-bills-pro.vercel.app/)
+[![Prettybills](https://img.shields.io/badge/Prettybills-015EFB?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTQgMmgxNnYyMGwtMi43LTEuOEwxNC43IDIyIDEyIDIwLjIgOS4zIDIybC0yLjYtMS44TDQgMjJ6IiBmaWxsPSIjZmZmIi8%2BPHJlY3QgeD0iNyIgeT0iNiIgd2lkdGg9IjEwIiBoZWlnaHQ9IjIiIHJ4PSIxIiBmaWxsPSIjRjQzRjVFIi8%2BPHJlY3QgeD0iNyIgeT0iMTAiIHdpZHRoPSI3IiBoZWlnaHQ9IjIiIHJ4PSIxIiBmaWxsPSIjRjU5RTBCIi8%2BPHJlY3QgeD0iNyIgeT0iMTQiIHdpZHRoPSI5IiBoZWlnaHQ9IjIiIHJ4PSIxIiBmaWxsPSIjMTBCOTgxIi8%2BPC9zdmc%2B)](https://pretty-bills-pro.vercel.app/)
 [![SnapLnk](https://img.shields.io/badge/Snaplnk.pro-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://snaplnk.pro)
 [![agent-skills](https://img.shields.io/badge/agent--skills-ffffff?style=for-the-badge&logo=anthropic&logoColor=black&borderRadius=6)](https://slopless-ui-skills.vercel.app/)
 [![GitHub](https://img.shields.io/badge/TensorLM.io-CC5500?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://github.com/Hilal-11)
