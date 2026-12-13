@@ -24,11 +24,11 @@
 
 <div align="right">
 
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/your_handle)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your_handle)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/your_handle)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/your_handle)
-[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/your_handle)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://hila-11.com)
+[![X](https://img.shields.io/badge/X-black?style=flat&logo=x&logoColor=white)](https://x.com/your_handle)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-black?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/your_handle)
+[![Instagram](https://img.shields.io/badge/Instagram-black?style=flat&logo=instagram&logoColor=white)](https://instagram.com/your_handle)
+[![LeetCode](https://img.shields.io/badge/LeetCode-black?style=flat&logo=leetcode&logoColor=white)](https://leetcode.com/your_handle)
+[![Codeforces](https://img.shields.io/badge/Codeforces-black?style=flat&logo=codeforces&logoColor=white)](https://codeforces.com/profile/your_handle)
+[![Portfolio](https://img.shields.io/badge/Portfolio-black?style=flat&logo=vercel&logoColor=white)](https://hila-11.com)
 
 </div>
