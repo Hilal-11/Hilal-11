@@ -16,10 +16,10 @@
 </div>
 
 - 😶‍🌫️ Self taught software engineer, i love to build softwares.
-- 🧩 Creator of [lokalhostui](https://localhostui.com) a tiny product.
-- 🧑‍💻 Creator of [snaplnk.pro](https://snaplnk.pro) url-shortener.
-- ⭐ Creator of [pretty-bills](https://pretty-bills-pro.vercel.app/) make pretty invoices.
-- 🧼 No ai slop manifesto want proof [ui-skills.dev](https://slopless-ui-skills.vercel.app/), then try your favorite ui-skill.
+- 🧩 Creator of <a href="https://localhostui.com" style="color:#0969DA;text-decoration:underline;">lokalhostui</a> a tiny product.
+- 🧑‍💻 Creator of <a href="https://snaplnk.pro" style="color:#0969DA;text-decoration:underline;">snaplnk.pro</a> url-shortener.
+- ⭐ Creator of <a href="https://pretty-bills-pro.vercel.app/" style="color:#0969DA;text-decoration:underline;">pretty-bills</a> make pretty invoices.
+- 🧼 No ai slop manifesto want proof <a href="https://slopless-ui-skills.vercel.app/" style="color:#0969DA;text-decoration:underline;">ui-skills.dev</a>, then try your favorite ui-skill.
 - 🫠 tech | cinema | games | sleep | solitude.
 
 <div align="right">
