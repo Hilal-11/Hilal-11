@@ -16,7 +16,7 @@
 </div>
 
 - 😶‍🌫️ Self taught software engineer, i love to build softwares.
-- 🧩 Creator of <a href="https://localhostui.com" style="color:#0969DA;text-decoration:underline;">lokalhostui</a> a tiny product.
+- 🧩 Creator of ![lokalhostui](https://img.shields.io/badge/lokalhostui-0969DA?style=flat-square) a tiny product.
 - 🧑‍💻 Creator of <a href="https://snaplnk.pro" style="color:#0969DA;text-decoration:underline;">snaplnk.pro</a> url-shortener.
 - ⭐ Creator of <a href="https://pretty-bills-pro.vercel.app/" style="color:#0969DA;text-decoration:underline;">pretty-bills</a> make pretty invoices.
 - 🧼 No ai slop manifesto want proof <a href="https://slopless-ui-skills.vercel.app/" style="color:#0969DA;text-decoration:underline;">ui-skills.dev</a>, then try your favorite ui-skill.
