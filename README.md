@@ -26,7 +26,7 @@
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-white?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/your_handle)
 [![Codeforces](https://img.shields.io/badge/Codeforces-white?style=flat&logo=codeforces&logoColor=black)](https://codeforces.com/profile/your_handle)
-[![Hilal_](https://img.shields.io/badge/X-white?style=flat&logo=x&logoColor=black)](https://x.com/your_handle)
+[![Hilal_](https://img.shields.io/badge/Hilal-white?style=flat&logo=x&logoColor=black)](https://x.com/your_handle)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-white?style=flat&logo=linkedin&logoColor=black)](https://linkedin.com/in/your_handle)
 [![Instagram](https://img.shields.io/badge/Instagram-white?style=flat&logo=instagram&logoColor=black)](https://instagram.com/your_handle)
 [![Portfolio](https://img.shields.io/badge/Portfolio-white?style=flat&logo=vercel&logoColor=black)](https://hila-11.com)
