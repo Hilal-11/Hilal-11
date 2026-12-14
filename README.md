@@ -18,7 +18,7 @@
 - 🧩 Creator of <a href="https://localhostui.com" style="color:#0969DA;text-decoration:underline;">lokalhostui</a> a tiny product.
 - 🧑‍💻 Creator of <a href="https://snaplnk.pro" style="color:#0969DA;text-decoration:underline;">snaplnk.pro</a> url-shortener.
 - ⭐ Creator of <a href="https://pretty-bills-pro.vercel.app/" style="color:#0969DA;text-decoration:underline;">pretty-bills</a> make pretty invoices.
-- 🧼 No ai slop manifesto want proof <a href="https://slopless-ui-skills.vercel.app/" style="color:#0969DA;text-decoration:underline;">sloplessui</a>, then try your favorite ui-skill.
+- 🧼 No ai slop manifesto want proof <a href="https://slopless-ui-skills.vercel.app/" style="color:#0969DA;text-decoration:underline;">agent-skills-sloples-ui</a>, then try your favorite ui-skill.
 - 🫠 tech | cinema | games | sleep | solitude.
 
 <div align="right">
